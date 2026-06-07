@@ -1,0 +1,23 @@
+{
+    "id": 94985152,
+    "name": "Ubongo Z",
+    "author": "Firenox",
+    "creators": ["Needles", "Firenox", "Pla"],
+    "verifier": "Firenox",
+    "verification": "https://youtu.be/QS5jsMuiGTM?si=sik8gXLounnqwAyI",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/-khuYGxy9gY?t=7",
+        "hz": 240,
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

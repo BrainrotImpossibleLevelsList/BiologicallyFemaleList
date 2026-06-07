@@ -1,0 +1,53 @@
+{
+    "id": 65993811,
+    "name": "Bioody Bodis",
+    "author": "zHowie",
+    "creators": [],
+    "verifier": "zHowie",
+    "verification": "https://www.youtube.com/watch?v=6eEgYpUk4QI",
+    "percentToQualify": "100",
+    "fps": "any",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=Jcs74yk-72I",
+        "hz": 90,
+        "percent": 100,
+        "mobile": "true"
+        },
+        {
+         "user": "Frozix",
+         "hz": 360,
+         "percent": 100
+        },
+        {
+            "user": "aelzfr",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1292309685868695573",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "LucaGMD",
+            "link": "https://youtu.be/LSKzQuEG9rA",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "ArMaintEresebs",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1301825585500389427",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://youtu.be/M2CHCA4FvGo",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}

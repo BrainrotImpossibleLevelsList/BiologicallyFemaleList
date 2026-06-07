@@ -1,0 +1,23 @@
+{
+    "id": 64866304,
+    "name": "Knali Challenge",
+    "author": "Needless",
+    "creators": [],
+    "verifier": "JoinMolten",
+    "verification": "https://youtu.be/6UM9FOkqjy4?t=223",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=lFHD6bBumUM",
+        "hz": 360,
+        "percent": 100
+        },
+        {
+         "user": "IsntAdam",
+         "hz": 360,
+         "percent": 100
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "id": 63369856,
+    "name": "Pink",
+    "author": "Needless",
+    "creators": [],
+    "verifier": "MeowPau",
+    "verification": "https://www.youtube.com/watch?v=hKb9yiVPC_c",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/HpgDyQt4AAM?t=14",
+        "hz": 240,
+        "percent": 100
+        },
+        {
+            "user": "Wavelog",
+            "link": "https://www.youtube.com/watch?v=xmwphrgx_PE",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "ArMaintEresebs",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1301825458664640543",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 111882540,
+    "name": "determination spam",
+    "author": "Kirilowplay",
+    "creators": [],
+    "verifier": "RDO209K",
+    "verification": "https://youtu.be/QOYoAvhTL8M",
+    "percentToQualify": "100",
+    "fps": "Any",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/live/t7ecRlZf0vc?si=IF69eUgR5amuV2h_",
+        "hz": "CBF",
+        "percent": 100
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://youtu.be/0FJosCoelag",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}

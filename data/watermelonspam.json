@@ -1,0 +1,34 @@
+{
+    "id": 65288453,
+    "name": "Watermelon Spam",
+    "author": "Needless",
+    "creators": [],
+    "verifier": "JoinMolten",
+    "verification": "https://youtu.be/90yiKBaOLUU?si=zU3cvmQVQprmfLJQ",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+      {
+        "user": "Frozix",
+        "hz": 360,
+        "percent": 100
+      },
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/aTdklBCBjiI?t=715",
+        "percent": 100,
+        "hz": 240
+      },
+        {
+            "user": "galbeni7",
+            "link": "https://www.youtube.com/watch?v=f_N5whFARc4",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

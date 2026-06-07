@@ -1,0 +1,23 @@
+{
+    "id": 65858208,
+    "name": "Modded Minecraft",
+    "author": "DubbyBall",
+    "creators": [],
+    "verifier": "DubbyBall",
+    "verification": "https://youtube.com/watch?v=D_Yv5AhRHY0",
+    "percentToQualify": "100",
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/QAzdRnuHvdI?t=10",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

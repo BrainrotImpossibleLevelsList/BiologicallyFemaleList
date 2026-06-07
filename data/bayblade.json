@@ -1,0 +1,35 @@
+{
+    "id": 66254475,
+    "name": "Bayblade",
+    "author": "MeowPau",
+    "creators": [],
+    "verifier": "MeowPau",
+    "verification": "https://www.youtube.com/watch?v=GrNDyQjFCgo",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=IoXV2Jzvb8c",
+        "hz": 360,
+        "percent": 100
+        },
+        {
+            "user": "JeDoesStuff",
+            "link": "https://www.youtube.com/watch?v=RspCj9Bs2Tg",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "galbeni7",
+            "hz": 240,
+            "percent": 100,
+            "link": "https://youtu.be/OZUlyXHHUTE"
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

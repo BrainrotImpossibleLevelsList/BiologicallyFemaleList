@@ -1,0 +1,35 @@
+{
+    "id": 67262498,
+    "name": "MODERN VIP",
+    "author": "SumRandomDude",
+    "creators": [],
+    "verifier": "JoinMolten",
+    "verification": "https://www.youtube.com/watch?v=nsEKVgiY_3s",
+    "percentToQualify": "100",
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=AaNEp_e1I70",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "PureL",
+            "link": "https://medal.tv/games/geometry-dash/clips/iOasOdFOCRDDfkZRS/d1337cucVMmQ?invite=cr-MSx2dUksNDY0ODc4OSw",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "EmpanadR",
+            "link": "https://youtu.be/FRP-3B1RVjs?si=ElNavD4f7u8BmqhG",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

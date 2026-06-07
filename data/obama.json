@@ -1,0 +1,23 @@
+{
+    "id": 66341096,
+    "name": "Ultra Obama Chall 2",
+    "author": "BensonGD",
+    "creators": [],
+    "verifier": "BensonGD",
+    "verification": "https://clips.twitch.tv/CorrectNeighborlyPoultryPartyTime",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/AM5IgPY0s1I?si=YR0Cr-pDWdnk3zY-&t=94",
+        "hz": "CBF",
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

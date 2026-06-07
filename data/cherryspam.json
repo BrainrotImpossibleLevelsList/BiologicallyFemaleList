@@ -1,0 +1,34 @@
+{
+    "id": 65621527,
+    "name": "Cherry Spam",
+    "author": "Needless",
+    "creators": [],
+    "verifier": "Frozix",
+    "verification": "https://youtu.be/eSZLVCLVQw4?si=_qHqkONsYlYywENo",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/aTdklBCBjiI?t=1097",
+        "hz": 240,
+        "percent": 100
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://www.youtube.com/watch?v=2_8w-TenikY",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "xvFLYINGPIGSvx",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}

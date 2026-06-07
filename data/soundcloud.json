@@ -1,0 +1,30 @@
+{
+    "id": 99420811,
+    "name": "Soundcloud",
+    "author": "DubbyBall",
+    "creators": [],
+    "verifier": "DubbyBall",
+    "verification": "https://youtu.be/0x9F5EVmfnc?si=QqkqV1GhJvBVNwGc",
+    "percentToQualify": "100",
+    "fps": "59",
+    "records": [
+        {
+            "user":"AmIAHamburger",
+            "link": "https://youtu.be/0x9F5EVmfnc?si=QqkqV1GhJvBVNwGc",
+            "percent": 100,
+            "hz": 59
+        },
+        {
+            "user": "Pastelliano",
+            "link": "https://youtu.be/blx7gemw8HQ?si=5ezkWrR85oPzUeYH",
+            "percent": 100,
+            "hz": 59
+        },
+        {
+            "user": "PaperGuy",
+            "link": "https://youtu.be/2gjq2ToFdCo?si=0Xmn5reJsNP-0Fg2",
+            "percent": 100,
+            "hz": 59
+        }
+    ]
+}

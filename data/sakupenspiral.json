@@ -1,0 +1,24 @@
+{
+    "id": 93189430,
+    "name": "Sakupen Spiral",
+    "author": "EmpanadR",
+    "creators": [],
+    "verifier": "JRCGD",
+    "verification": "https://youtu.be/k8flqZvcNw8?si=04WSdQQJNcQL-zVB",
+    "percentToQualify": "100",
+    "fps": "240/360",
+    "records": [
+        {
+            "user": "Me24345",
+            "link": "https://youtu.be/k8flqZvcNw8?si=04WSdQQJNcQL-zVB",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Frozix",
+            "link": "https://youtu.be/77XCangNzRE?si=EzPjYERwcsOUGvX0&t=34",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}

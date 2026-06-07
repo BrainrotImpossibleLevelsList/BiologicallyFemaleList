@@ -1,0 +1,24 @@
+{
+    "id": 92082117,
+    "name": "Contribution",
+    "author": "PaperGuy1",
+    "creators": [],
+    "verifier": "AmIAHamburger",
+    "verification": "https://youtu.be/OkqQX2Enl-4?si=BK31vpQe2wuoGMdJ",
+    "percentToQualify": "100",
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=RE2jJiPft98",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60,
+            "link": "https://youtu.be/wxcIPx0aLH0?si=rCHA2j9rqk42Uzki"
+        }
+    ]
+}
