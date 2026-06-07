@@ -1,0 +1,19 @@
+{
+    "id": 104984223,
+    "name": "floam demon",
+    "author": "nucleus",
+    "creators": [],
+    "verifier": "nucleus",
+    "verification": "https://youtu.be/NkQYmLcbk6g?si=ZCoOm7EQh1C0s4n-",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/AM5IgPY0s1I?si=utXcK9Nhrxx-qdl1&t=119",
+        "hz": 60,
+        "percent": 100
+        }
+    ]
+}

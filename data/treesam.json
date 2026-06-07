@@ -1,0 +1,30 @@
+{
+    "id": 104606133,
+    "name": "Tree Sam",
+    "author": "JeDoesStuff",
+    "creators": [],
+    "verifier": "JeDoesStuff",
+    "verification": "https://youtu.be/FPj3hJYIexA",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60-240",
+    "records": [
+        {
+            "user": "aelzfr",
+            "link": "https://youtu.be/AXk6llOSv-w",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "IsntAdam",
+            "link": "https://youtu.be/GaYKl-jstyY?si=_nU3Snlqn5IecRtQ",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+        "user": "pixelfactorial",
+        "hz": "CBF",
+        "percent": 100
+        }
+    ]
+}

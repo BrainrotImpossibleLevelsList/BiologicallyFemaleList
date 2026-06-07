@@ -1,0 +1,60 @@
+{
+    "id": 109729350,
+    "name": "PaperGuy Challenge",
+    "author": "Frozix",
+    "creators": [],
+    "verifier": "Frozix",
+    "verification": "https://youtu.be/e6DXm6otZJY",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "CBF",
+    "records": [
+        {
+            "user": "PaperGuy",
+            "hz": "CBF",
+            "link": "https://youtu.be/LOW_dNgACRs?si=s_PJhQD-__QlOIIL",
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "hz": "CBF",
+            "link": "https://cdn.discordapp.com/attachments/1268386862079283222/1303666595121336440/2024-11-06_11-20-23_online-video-cutter.com-8.mp4?ex=675422a1&is=6752d121&hm=ba7311ef18db1fde5dfd516e65ec3021937c7fac0960d1f6f5f891897b62fec9&",
+            "percent": 100
+        },
+        {
+            "user": "xvFLYINGPIGSvx",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "wshock0",
+            "hz": "240",
+            "link": "https://www.youtube.com/watch?v=As6R6dSqEzk",
+            "percent": 100
+        },
+        {
+            "user": "ywuChaos",
+            "hz": "240",
+            "link": "https://youtu.be/Bg6l7lz2K1o",
+            "percent": 100
+        },
+        {
+            "user": "PureL",
+            "link": "https://youtu.be/tFysj9s6jbY",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://www.youtube.com/watch?v=mdgggYKDy7w",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "CoffeeChips",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1335725483186458816",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "id": 114357687,
+    "name": "thats so unrizzful",
+    "author": "blightedcoconut",
+    "creators": [],
+    "verifier": "Blighted",
+    "verification": "https://youtu.be/SIw2lA7BdcE",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "CBF",
+    "records": [
+        {
+            "user": "galbeni7",
+            "hz": "CBF",
+            "link": "https://www.youtube.com/watch?v=rab6kObfk-o",
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+         "user": "ywuChaos",
+         "hz": "CBF",
+         "percent": 100,
+         "link": "https://youtu.be/gWVxgPL04aI"
+        }
+    ]
+}

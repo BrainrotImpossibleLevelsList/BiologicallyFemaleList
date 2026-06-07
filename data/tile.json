@@ -1,0 +1,19 @@
+{
+    "id": 114691240,
+    "name": "tileairname",
+    "author": "pixelfactorial",
+    "creators": [],
+    "verifier": "pixelfactorial",
+    "verification": "https://youtu.be/n-JUzZuZF8w",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "68",
+    "records": [
+        {
+        "user": "PaperGuy",
+      "link": "https://youtu.be/9FZGqjyfl_Q",
+      "hz": 68,
+      "percent": 100
+        }
+    ]
+}

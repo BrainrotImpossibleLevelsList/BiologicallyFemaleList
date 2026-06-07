@@ -1,0 +1,48 @@
+{
+    "id": 67355805,
+    "name": "End Credits",
+    "author": "JoinMolten",
+    "creators": [],
+    "verifier": "JoinMolten",
+    "verification": "https://youtu.be/P9NA4oGBv0c?si=udbKuLM5WJFrtKK8",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=zEI-EjekB_M",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+        "user": "pixelfactorial",
+        "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1312322521273733140",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+        "user": "Xnor",
+        "link": "https://youtu.be/nkA30MSuDFo",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+        "user": "galbeni7",
+        "link": "https://youtu.be/P-ePrtyE4qk",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+        "user": "ywuChaos",
+        "link": "https://youtu.be/_sqkvmxKjF4",
+        "hz": 60,
+        "percent": 100
+        }
+    ]
+}
