@@ -1,0 +1,24 @@
+{
+    "id": 80613435,
+    "name": "redragon griffin",
+    "author": "Pastelliano",
+    "creators": [],
+    "verifier": "Pastelliano",
+    "verification": "https://youtu.be/pAqH7r512hA?si=Nj4Jc2O7ZqLmIQjt",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=aV5iuliJCVs",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}

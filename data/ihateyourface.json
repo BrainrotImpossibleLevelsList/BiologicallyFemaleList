@@ -1,0 +1,43 @@
+{
+    "id": 111945720,
+    "name": "i hate your face",
+    "author": "nucleus",
+    "creators": [],
+    "verifier": "nucleus",
+    "verification": "https://youtu.be/9IKt7Ic5SdU?si=ZHGH_R5eoSs3yU3Y",
+    "percentToQualify": 100,
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+            "user": "galbeni7",
+            "link": "https://youtu.be/fQJ7mNoFKBU",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1304670724321185844",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "IsntAdam",
+            "link": "https://www.youtube.com/watch?v=wxhnfvg-u3Y",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "Frozix",
+            "link": "https://youtu.be/VyPal1zuB5c",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "PalomitaOG",
+            "link": "https://youtu.be/0QhxeqyX8cs?si=gq0sSyyvcriU3K1W",
+            "hz": 60,
+            "percent": 100
+        }
+    ]
+}

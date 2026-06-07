@@ -1,0 +1,36 @@
+[
+    {
+        "role": "owner",
+        "name": "nucleus",
+        "link": "https://www.youtube.com/@900bpm"
+    },
+    {
+        "role": "owner",
+        "name": "MM9000",
+        "link": "https://youtube.com/@moistmosquito9000"
+    },
+    {
+        "role": "owner",
+        "name": "PaperGuy",
+        "link": "https://youtube.com/@paperguy_"
+    },
+    {
+        "role": "admin",
+        "name": "aelzfr",
+        "link": "https://www.youtube.com/@aelzfr"
+    },
+    {
+        "role": "admin",
+        "name": "LucaGMD"
+    },
+        {
+        "role": "dev",
+        "name": "aelzfr",
+        "link": "https://www.youtube.com/@aelzfr"
+    },
+    {
+        "role": "dev",
+        "name": "nucleus",
+        "link": "https://www.youtube.com/@triplespamlegend"
+    }
+]

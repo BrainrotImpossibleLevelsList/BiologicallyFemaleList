@@ -1,0 +1,52 @@
+{
+    "id": 65288453,
+    "name": "Watermelon Spam",
+    "author": "Needless",
+    "creators": [],
+    "verifier": "JoinMolten",
+    "verification": "https://youtu.be/90yiKBaOLUU?si=zU3cvmQVQprmfLJQ",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "240/360",
+    "records": [
+      {
+        "user": "Frozix",
+        "hz": 360,
+        "percent": 100
+      },
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/aTdklBCBjiI?t=715",
+        "percent": 100,
+        "hz": 240
+      },
+        {
+            "user": "galbeni7",
+            "link": "https://www.youtube.com/watch?v=f_N5whFARc4",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "aelzfr",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1311849563933511711",
+            "percent": 100,
+            "hz": "CBF"
+        },
+        {
+            "user": "MM9000",
+            "percent": 100,
+            "hz": "CBF"
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://cdn.discordapp.com/attachments/1268386862079283222/1319170051311534164/2024-12-19_06-07-16_online-video-cutter.com.mp4?ex=6764fc59&is=6763aad9&hm=aaa20f5324997b90c791f886529bd6ea91829889dc17395c9064e8afedb883c8&",
+            "percent": 100,
+            "hz": "CBF"
+        }
+    ]
+}

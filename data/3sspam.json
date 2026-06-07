@@ -1,0 +1,13 @@
+{
+    "id": 96828048,
+    "name": "3 seconds spam",
+    "author": "nucleus",
+    "creators": ["UFWM", "nucleus"],
+    "verifier": "nucleus",
+    "verification": "https://youtu.be/H88gzlYgv1I?t=155",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+    ]
+}

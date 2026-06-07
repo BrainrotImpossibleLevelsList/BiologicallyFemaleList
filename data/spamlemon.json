@@ -1,0 +1,31 @@
+{
+    "id": 95253798,
+    "name": "Spam Lemon",
+    "author": "nucleus",
+    "creators": [],
+    "verifier": "nucleus",
+    "verification": "https://youtu.be/8Rfse5tCOMA",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/KbaDRjrpIM0?t=10",
+        "hz": 60,
+        "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1312303582984409142",
+            "hz": 60,
+            "percent": 100
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://www.youtube.com/watch?v=O1idN-CVlO8",
+            "hz": 60,
+            "percent": 100
+        }
+    ]
+}

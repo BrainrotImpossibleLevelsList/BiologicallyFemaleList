@@ -1,0 +1,36 @@
+{
+    "id": 64228970,
+    "name": "what",
+    "author": "UFWM",
+    "creators": [],
+    "verifier": "UFWM",
+    "verification": "https://youtube.com/watch?v=wLqyCOpGRCo",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "59",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://www.youtube.com/watch?v=ukKhkegITP4",
+        "hz": 59,
+        "percent": 100
+        },
+        {
+         "user": "Pastelliano",
+         "hz": 59,
+         "percent": 100
+        },
+        {
+        "user": "me24345",
+        "link": "https://www.youtube.com/watch?v=9kxRywafktg&ab_channel=me%21",
+        "hz": 59,
+        "percent": 100
+        },
+        {
+        "user": "EmpanadR",
+        "link": "https://youtu.be/83YXmPZ6xM8?si=3VnY0tY2XYWs4BOw",
+        "hz": 59,
+        "percent": 100
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "id": 64802301,
+    "name": "URMSSLG",
+    "author": "Needless",
+    "creators": ["Needless", "RedUniverse"],
+    "verifier": "Ncat",
+    "verification": "https://youtu.be/438UK79bjys?t=33",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "240/360",
+    "records": [
+        {
+        "user": "PaperGuy",
+        "link": "https://youtu.be/aTdklBCBjiI?t=624",
+        "hz": 240,
+        "percent": 100
+        },
+        {
+            "user": "Frozix",
+            "link": "https://youtu.be/XNNqUlCwT98?si=ra6rES2DjK_rR5Xa",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "MM9000",
+            "link": "https://www.youtube.com/watch?v=FZyoZS1loqc",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "IsntAdam",
+            "link": "https://www.youtube.com/watch?v=IYXU2_wR1VA",
+            "hz": 360,
+            "percent": 100
+        },
+        {
+            "user": "galbeni7",
+            "link": "https://youtu.be/8ExF_H2zmhQ",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "RDO209K",
+            "link": "https://youtu.be/lqP-VAYuU1Y",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "aelzfr",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "xvFLYINGPIGSvx",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "flowa55",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1317317536773050389",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "PureL",
+            "link": "https://www.youtube.com/watch?v=2Rc1M0KoTVc",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1319168789711163485",
+            "hz": 240,
+            "percent": 100
+        }
+    ]
+}

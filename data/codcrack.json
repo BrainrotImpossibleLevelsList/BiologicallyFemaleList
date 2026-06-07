@@ -1,0 +1,50 @@
+{
+    "id": 69103025,
+    "name": "Cod Crack Extention",
+    "author": "Tap33",
+    "creators": [],
+    "verifier": "Tap33",
+    "verification": "https://youtu.be/oaFVJNEVm3k?si=HNd3f18YD-fW34eG",
+    "percentToQualify": "100",
+    "handcam": 0,
+    "fps": "60",
+    "records": [
+        {
+            "user": "PaperGuy",
+            "link": "https://www.youtube.com/watch?v=QAzdRnuHvdI",
+            "hz": 60,
+            "percent": 100
+        },
+            {
+            "user": "Frozix",
+            "link": "https://www.youtube.com/watch?v=fEI4z5yZdxA",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "nucleus",
+            "hz": 60,
+            "percent": 100,
+            "mobile": true
+        },
+        {
+            "user": "Me24345",
+            "percent": 100,
+            "hz": 60,
+            "link": "https://youtu.be/h-Nk4Icggqg?si=6bjSyUoaRNg0NxXr"
+        },
+        {
+            "user": "galbeni7",
+            "percent": 100,
+            "hz": 60,
+            "link": "https://youtu.be/opo9ggZ37w0"
+        },
+        {
+            "user": "Xnor",
+            "percent": 100,
+            "hz": 60,
+            "link": "https://youtu.be/ps_rTlXfawQ"
+        }
+
+    ]
+}
